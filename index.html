@@ -3,144 +3,292 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="google-site-verification" content="y-nH8OgBPjiYrQWjCGHK8ftdgsSMa2M41mbcZGwze8o" />
 
-  <title>Umut Ahmet | Resmî Web Sitesi</title>
-  <meta name="description" content="Umut Ahmet – besteci, söz yazarı ve yorumcu. Projeler, diskografi, videolar, konserler ve iletişim." />
-  <meta name="author" content="Umut Ahmet" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Umut Ahmet | Resmî Web Sitesi" />
-  <meta property="og:description" content="Besteci, söz yazarı ve yorumcu. Projeler, diskografi, videolar, konserler ve iletişim." />
-  <meta property="og:image" content="https://images.unsplash.com/photo-1511379938547-c1f69419868d?q=80&w=1920&auto=format&fit=crop" />
+  <!-- Google Search Console doğrulama -->
+  <meta
+    name="google-site-verification"
+    content="y-nH8OgBPjiYrQWjCGHK8ftdgsSMa2M41mbcZGwze8o"
+  />
+
+  <!-- Ana SEO -->
+  <title>Umut Ahmet (Umut Ahmet Beceren) | Resmî Sanatçı Web Sitesi</title>
+
+  <meta
+    name="description"
+    content="Umut Ahmet, gerçek adıyla Umut Ahmet Beceren; Türk müzisyen, besteci, söz yazarı ve yorumcudur. Resmî sanatçı web sitesi, biyografi, müzik ve sanatçı profilleri."
+  />
+
+  <meta
+    name="author"
+    content="Umut Ahmet Beceren"
+  />
+
+  <meta name="robots" content="index, follow" />
+
+  <link
+    rel="canonical"
+    href="https://umutahmet-cmd.github.io/"
+  />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="profile" />
+  <meta
+    property="og:title"
+    content="Umut Ahmet (Umut Ahmet Beceren) | Resmî Sanatçı Web Sitesi"
+  />
+  <meta
+    property="og:description"
+    content="Umut Ahmet, gerçek adıyla Umut Ahmet Beceren; müzisyen, besteci, söz yazarı ve yorumcu."
+  />
+  <meta
+    property="og:url"
+    content="https://umutahmet-cmd.github.io/"
+  />
+  <meta
+    property="og:image"
+    content="https://commons.wikimedia.org/wiki/Special:FilePath/GECE_MAVISI_ALBUM_KAPAK_MASTER.jpg"
+  />
+
   <meta name="twitter:card" content="summary_large_image" />
+  <meta
+    name="twitter:title"
+    content="Umut Ahmet | Resmî Sanatçı Web Sitesi"
+  />
+  <meta
+    name="twitter:description"
+    content="Umut Ahmet, gerçek adıyla Umut Ahmet Beceren; müzisyen, besteci, söz yazarı ve yorumcu."
+  />
+
+  <!-- Resmî kimlik bağlantıları -->
+  <link
+    rel="me"
+    href="https://www.instagram.com/umutahmetbeceren/"
+  />
+
+  <link
+    rel="me"
+    href="https://open.spotify.com/artist/1eGYL5tHN1gCEvm2GF45Tm"
+  />
+
+  <link
+    rel="me"
+    href="https://music.apple.com/tr/artist/umut-ahmet/1184258388"
+  />
+
+  <link
+    rel="me"
+    href="https://musicbrainz.org/artist/20d787d2-9439-4a7f-8a20-ec64018e431c"
+  />
+
+  <link
+    rel="me"
+    href="https://www.wikidata.org/wiki/Q136645344"
+  />
+
+  <link
+    rel="me"
+    href="https://www.youtube.com/@UmutAhmetle90larT%C3%BCrk%C3%A7e%C5%9Eark%C4%B1lar"
+  />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
 
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              200: '#c7d2fe',
+              300: '#a5b4fc',
+              400: '#818cf8',
+              500: '#6366f1',
+              600: '#4f46e5',
+              700: '#4338ca',
+              800: '#3730a3',
+              900: '#312e81'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google / Schema.org sanatçı kimliği -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://umutahmet-cmd.github.io/#umut-ahmet",
+    "name": "Umut Ahmet",
+    "alternateName": "Umut Ahmet Beceren",
+    "url": "https://umutahmet-cmd.github.io/",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/GECE_MAVISI_ALBUM_KAPAK_MASTER.jpg",
+    "nationality": {
+      "@type": "Country",
+      "name": "Türkiye"
+    },
+    "jobTitle": [
+      "Müzisyen",
+      "Besteci",
+      "Söz Yazarı",
+      "Yorumcu"
+    ],
+    "description": "Umut Ahmet, gerçek adıyla Umut Ahmet Beceren; Türk müzisyen, besteci, söz yazarı ve yorumcudur.",
+    "sameAs": [
+      "https://www.wikidata.org/wiki/Q136645344",
+      "https://open.spotify.com/artist/1eGYL5tHN1gCEvm2GF45Tm",
+      "https://music.apple.com/tr/artist/umut-ahmet/1184258388",
+      "https://musicbrainz.org/artist/20d787d2-9439-4a7f-8a20-ec64018e431c",
+      "https://www.youtube.com/@UmutAhmetle90larT%C3%BCrk%C3%A7e%C5%9Eark%C4%B1lar",
+      "https://www.instagram.com/umutahmetbeceren/"
+    ]
+  }
+  </script>
+
   <style>
-    html { scroll-behavior: smooth; }
-    body { background-color: #0f172a; color: white; font-family: system-ui, sans-serif; }
-    header { position: sticky; top: 0; background: rgba(15,23,42,0.9); backdrop-filter: blur(8px); z-index: 50; }
-    nav a { color: #e2e8f0; margin: 0 12px; font-weight: 500; }
-    nav a:hover { color: #818cf8; }
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background:
+        radial-gradient(circle at top, #1e1b4b 0%, #030712 50%);
+    }
+
+    .glass {
+      backdrop-filter: blur(10px);
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.10);
+    }
   </style>
 </head>
 
-<body>
+<body class="bg-gray-950 text-white font-sans">
 
-  <!-- HEADER -->
-  <header class="py-4 shadow-lg">
-    <div class="max-w-6xl mx-auto flex justify-between items-center px-4">
-      <h1 class="text-2xl font-bold text-indigo-400">UMUT AHMET</h1>
-      <nav>
-        <a href="#hakkinda">Hakkında</a>
-        <a href="#dinle">Dinle</a>
-        <a href="#diskografi">Diskografi</a>
-        <a href="#iletisim">İletişim</a>
-      </nav>
-    </div>
-  </header>
+  <main class="min-h-screen flex flex-col justify-center items-center text-center p-8">
 
-  <!-- HERO -->
-  <section class="text-center py-20 bg-gradient-to-b from-[#1e293b] to-[#0f172a]">
-    <h2 class="text-4xl font-bold mb-4">Umut Ahmet</h2>
-    <p class="text-gray-300 text-lg">Besteci, söz yazarı ve yorumcu</p>
-    <p class="mt-3 text-indigo-400">Resmî web sitesi</p>
-  </section>
+    <div class="max-w-4xl">
 
-  <!-- HAKKINDA -->
-  <section id="hakkinda" class="py-16 bg-[#0f172a] text-gray-200 px-6">
-    <div class="max-w-4xl mx-auto">
-      <h2 class="text-3xl font-bold text-indigo-400 mb-6 text-center">🎙️ Hakkında</h2>
-      <p class="leading-relaxed text-lg">
-        1996 yılından bu yana sahnelerde olan <strong>Umut Ahmet Beceren</strong>, söz yazarı, besteci ve sahne sanatçısıdır. 
-        Müzikal yolculuğu; nostaljiyle yeniliği, duyguyla cazibeyi birleştiren üretim anlayışı üzerine kuruludur.
+      <p class="text-brand-400 uppercase tracking-[0.25em] text-sm font-semibold mb-5">
+        Resmî Sanatçı Web Sitesi
       </p>
-      <p class="leading-relaxed text-lg mt-4">
-        🎤 90’ların ikinci yarısında sahne performanslarıyla başlayan müzik serüveni, zamanla sadece icracılıkla sınırlı kalmamış;
-        kendi sözü ve besteleriyle üretim yapan bir sanatçı kimliğine dönüşmüştür.
-      </p>
-      <p class="leading-relaxed text-lg mt-4">
-        🏆 Yarışmalarda elde ettiği başarılar arasında; <em>TRT Altın Anten Beste Yarışması</em>, 
-        <em>Tanju Okan Pop Müzik Beste Yarışması</em> ve <em>Altın Güvercin Beste Yarışması</em> gibi etkinliklerde finalistlik ve mansiyonlar yer alır.
-        Bu başarılar, onun yalnızca bir sahne sanatçısı değil, aynı zamanda güçlü bir söz yazarı ve besteci olduğunu da kanıtlar niteliktedir.
-      </p>
-      <p class="leading-relaxed text-lg mt-4">
-        💽 Dijital platformlarda yayımlanan eserleri arasında; 
-        <strong>“Gece Mavisi”</strong> (TMC Müzik, 2017), <strong>“Kırık Mikrofon”</strong> (2023), 
-        <strong>“Samut”</strong> (2025) ve yapay zekâ solistlerle hazırlanan özel albüm <strong>“Böyle Bi’ Şey”</strong> (2025) bulunmaktadır.
-      </p>
-      <p class="leading-relaxed text-lg mt-4">
-        🎶 Eserleri; <strong>İrfan Özata</strong> ve <strong>Buray</strong> gibi sanatçılar tarafından da seslendirilmiştir. 
-        “Hasret Türküsü” ve “Masal” gibi sözleri, Türkçe pop ve sanat müziği arasında köprü kuran güçlü örneklerdir.
-      </p>
-    </div>
-  </section>
 
-  <!-- DİNLE -->
-  <section id="dinle" class="bg-gradient-to-b from-[#0f172a] to-[#1e293b] py-16 text-center text-white">
-    <div class="max-w-6xl mx-auto px-6">
-      <h2 class="text-3xl font-bold mb-6">🎧 Dinle</h2>
-      <p class="text-gray-300 mb-10 text-lg">Resmî profillerinden dinleyin:</p>
+      <h1 class="text-5xl md:text-7xl font-bold mb-5 text-white">
+        Umut Ahmet
+      </h1>
 
-      <div class="grid md:grid-cols-2 gap-8 items-center justify-center">
-        <div class="bg-[#1e1b4b] rounded-2xl p-4 shadow-lg">
-          <iframe 
-            style="border-radius:12px"
-            src="https://open.spotify.com/embed/artist/1eGYL5tHN1gCEvm2GF45Tm?utm_source=generator"
-            width="100%" height="352" frameborder="0" 
-            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
-          </iframe>
-        </div>
+      <p class="text-xl md:text-2xl text-gray-300 mb-3">
+        Besteci • Söz Yazarı • Yorumcu
+      </p>
 
-        <div class="rounded-2xl overflow-hidden shadow-lg">
-          <iframe 
-            width="100%" height="352"
-            src="https://www.youtube.com/embed/Y-skzlFLl8o"
-            title="Umut Ahmet - Resmî YouTube Videosu"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowfullscreen>
-          </iframe>
-        </div>
+      <!-- Google kimlik eşleştirmesi için önemli -->
+      <div class="glass rounded-2xl px-7 py-5 mt-8 inline-block">
+
+        <p class="text-gray-300">
+          <strong class="text-white">Sanatçı adı:</strong>
+          Umut Ahmet
+        </p>
+
+        <p class="text-gray-300 mt-2">
+          <strong class="text-white">Tam adı:</strong>
+          Umut Ahmet Beceren
+        </p>
+
       </div>
 
-      <div class="flex flex-wrap justify-center gap-4 mt-10">
-        <a href="https://open.spotify.com/intl-tr/artist/1eGYL5tHN1gCEvm2GF45Tm?si=1gdZNQcsQZq4ybr6niJMlg" target="_blank" class="px-5 py-2 bg-green-500 rounded-full font-semibold hover:bg-green-600 transition">Spotify</a>
-        <a href="https://music.apple.com/tr/artist/umut-ahmet/1184258388" target="_blank" class="px-5 py-2 bg-gray-700 rounded-full font-semibold hover:bg-gray-600 transition">Apple Music</a>
-        <a href="https://www.youtube.com/@UmutAhmetle90larT%C3%BCrk%C3%A7e%C5%9Eark%C4%B1lar" target="_blank" class="px-5 py-2 bg-red-600 rounded-full font-semibold hover:bg-red-500 transition">YouTube Kanalı</a>
-        <a href="https://www.instagram.com/umutahmetbeceren" target="_blank" class="px-5 py-2 bg-pink-600 rounded-full font-semibold hover:bg-pink-500 transition">Instagram</a>
-      </div>
-    </div>
-  </section>
+      <div class="max-w-3xl mx-auto mt-10">
 
-  <!-- DİSKOGRAFİ -->
-  <section id="diskografi" class="py-20 bg-gradient-to-b from-[#1e293b] to-[#0f172a] text-center">
-    <div class="max-w-5xl mx-auto px-6">
-      <h2 class="text-3xl font-bold mb-6 text-indigo-400">💿 Diskografi</h2>
-      <p class="text-gray-300 mb-10">Spotify’daki albüm ve single çalışmalarından bazıları:</p>
+        <h2 class="text-2xl font-semibold text-brand-400 mb-4">
+          Hakkında
+        </h2>
 
-      <div class="grid md:grid-cols-2 gap-8">
-        <iframe style="border-radius:12px" src="https://open.spotify.com/embed/album/1N2Qsn4J7fxTbyv6Fe1zPy?utm_source=generator" width="100%" height="380" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
-        <iframe style="border-radius:12px" src="https://open.spotify.com/embed/album/3X8Dd3RRSmDZfM2pkFLyIu?utm_source=generator" width="100%" height="380" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+        <p class="text-lg leading-relaxed text-gray-300">
+          <strong class="text-white">Umut Ahmet</strong>,
+          gerçek adıyla
+          <strong class="text-white">Umut Ahmet Beceren</strong>,
+          Türk müzisyen, besteci, söz yazarı ve yorumcudur.
+          Müzik çalışmalarını
+          <strong class="text-white">Umut Ahmet</strong>
+          sanatçı adıyla yayımlamaktadır.
+        </p>
+
       </div>
 
-      <p class="text-gray-400 mt-8">Tüm albümler → 
-        <a href="https://open.spotify.com/intl-tr/artist/1eGYL5tHN1gCEvm2GF45Tm" target="_blank" class="text-indigo-400 hover:underline">Spotify Profilini Aç</a>
-      </p>
+      <div class="mt-12 flex flex-wrap gap-3 justify-center">
+
+        <a
+          href="https://open.spotify.com/artist/1eGYL5tHN1gCEvm2GF45Tm"
+          target="_blank"
+          rel="me noopener noreferrer"
+          class="bg-green-600 hover:bg-green-700 px-6 py-3 rounded-xl font-semibold transition"
+        >
+          Spotify
+        </a>
+
+        <a
+          href="https://music.apple.com/tr/artist/umut-ahmet/1184258388"
+          target="_blank"
+          rel="me noopener noreferrer"
+          class="bg-gray-700 hover:bg-gray-600 px-6 py-3 rounded-xl font-semibold transition"
+        >
+          Apple Music
+        </a>
+
+        <a
+          href="https://www.youtube.com/@UmutAhmetle90larT%C3%BCrk%C3%A7e%C5%9Eark%C4%B1lar"
+          target="_blank"
+          rel="me noopener noreferrer"
+          class="bg-red-600 hover:bg-red-700 px-6 py-3 rounded-xl font-semibold transition"
+        >
+          YouTube
+        </a>
+
+        <a
+          href="https://www.instagram.com/umutahmetbeceren/"
+          target="_blank"
+          rel="me noopener noreferrer"
+          class="bg-pink-600 hover:bg-pink-700 px-6 py-3 rounded-xl font-semibold transition"
+        >
+          Instagram
+        </a>
+
+        <a
+          href="https://www.wikidata.org/wiki/Q136645344"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="bg-brand-600 hover:bg-brand-700 px-6 py-3 rounded-xl font-semibold transition"
+        >
+          Wikidata
+        </a>
+
+        <a
+          href="https://musicbrainz.org/artist/20d787d2-9439-4a7f-8a20-ec64018e431c"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="bg-gray-700 hover:bg-gray-600 px-6 py-3 rounded-xl font-semibold transition"
+        >
+          MusicBrainz
+        </a>
+
+      </div>
+
     </div>
-  </section>
 
-  <!-- İLETİŞİM -->
-  <section id="iletisim" class="py-16 bg-[#0f172a] text-center">
-    <h2 class="text-3xl font-bold text-indigo-400 mb-4">📩 İletişim</h2>
-    <p class="text-gray-300 mb-6">İşbirliği, sahne veya proje teklifleri için:</p>
-    <a href="mailto:info@umutahmet.com" class="text-indigo-400 hover:underline text-lg">info@umutahmet.com</a>
-  </section>
+  </main>
 
-  <!-- FOOTER -->
-  <footer class="text-center text-gray-400 py-6 bg-[#0f172a] border-t border-gray-800 mt-10">
-    <p>© 2025 Umut Ahmet. Tüm hakları saklıdır.</p>
+  <footer class="text-center text-gray-500 text-sm py-8 px-4">
+
+    <p>
+      Umut Ahmet • Umut Ahmet Beceren
+    </p>
+
+    <p class="mt-2">
+      © 2026 Umut Ahmet. Tüm hakları saklıdır.
+    </p>
+
   </footer>
 
 </body>
